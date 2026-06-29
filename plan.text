@@ -1,0 +1,68 @@
+CubeSolveX/
+│
+├── app/                            # Flutter App
+│   ├── ui/
+│   ├── scanner/
+│   ├── bluetooth/
+│   ├── animation/
+│   └── main.dart
+│
+├── solver/
+│   │
+│   ├── cube.py                     # Stores cube state
+│   ├── pieces.py                   # Edge & Corner slot definitions
+│   ├── moves.py                    # R1,R2,U1,U2...
+│   ├── move_engine.py              # Executes moves
+│   ├── piece_engine.py             # Find pieces
+│   ├── validator.py                # Valid cube?
+│   ├── solution_engine.py          # Stores solution moves
+│   │
+│   ├── search_engine/              # DSA Algorithms
+│   │   ├── bfs.py
+│   │   ├── dfs.py
+│   │   ├── iddfs.py
+│   │   ├── astar.py
+│   │   ├── idastar.py
+│   │   └── priority_queue.py
+│   │
+│   ├── heuristic_engine/
+│   │   ├── bottom_score.py
+│   │   ├── middle_score.py
+│   │   └── top_score.py
+│   │
+│   ├── dp_engine/
+│   │   ├── memo.py
+│   │   ├── cache.py
+│   │   └── state_hash.py
+│   │
+│   ├── stage_engine/
+│   │   ├── bottom_layer.py
+│   │   ├── middle_layer.py
+│   │   └── top_layer.py
+│   │
+│   ├── algorithms/
+│   │   ├── white_cross.py
+│   │   ├── white_corner.py
+│   │   ├── middle_edges.py
+│   │   ├── yellow_cross.py
+│   │   ├── yellow_corner.py
+│   │   ├── yellow_edges.py
+│   │   └── pll.py
+│   │
+│   ├── optimizer/
+│   │   └── optimize_moves.py
+│   │
+│   └── main.py
+│
+├── esp32/
+│   ├── bluetooth.ino
+│   ├── motor_driver.ino
+│   ├── parser.ino
+│   └── robot_controller.ino
+│
+├── docs/
+│   ├── Project_Report.pdf
+│   ├── Architecture.png
+│   └── Algorithms.md
+│
+└── README.md
